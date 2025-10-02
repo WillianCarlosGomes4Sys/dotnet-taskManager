@@ -1,0 +1,33 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.12.35707.178 d17.12
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskManager.API", "TaskManager.API\TaskManager.API.csproj", "{DAF57C7E-A41D-40A6-BF98-0C2313711786}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskManager.Communication", "TaskManager.Communication\TaskManager.Communication.csproj", "{270F93BF-123A-41E9-878E-62BB505C801E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TaskManager.Application", "TaskManager.Application\TaskManager.Application.csproj", "{687868C9-75D4-4320-A67E-77D486EBF496}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{DAF57C7E-A41D-40A6-BF98-0C2313711786}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DAF57C7E-A41D-40A6-BF98-0C2313711786}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DAF57C7E-A41D-40A6-BF98-0C2313711786}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DAF57C7E-A41D-40A6-BF98-0C2313711786}.Release|Any CPU.Build.0 = Release|Any CPU
+		{270F93BF-123A-41E9-878E-62BB505C801E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{270F93BF-123A-41E9-878E-62BB505C801E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{270F93BF-123A-41E9-878E-62BB505C801E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{270F93BF-123A-41E9-878E-62BB505C801E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{687868C9-75D4-4320-A67E-77D486EBF496}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{687868C9-75D4-4320-A67E-77D486EBF496}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{687868C9-75D4-4320-A67E-77D486EBF496}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{687868C9-75D4-4320-A67E-77D486EBF496}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal

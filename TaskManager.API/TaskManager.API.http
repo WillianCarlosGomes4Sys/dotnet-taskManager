@@ -1,0 +1,40 @@
+@TaskManager.API_HostAddress = http://localhost:5109
+
+POST {{TaskManager.API_HostAddress}}/api/task
+Content-Type: application/json
+
+{
+  "name": "Nova Tarefa",
+  "description": "Descrição da nova tarefa",
+  "priority": 1,
+  "dueDate": "2024-12-31T23:59:59",
+  "status": 0
+}
+
+###
+
+GET {{TaskManager.API_HostAddress}}/api/task
+Accept: application/json
+
+###
+
+GET {{TaskManager.API_HostAddress}}/api/task/1
+Accept: application/json
+
+###
+
+PUT {{TaskManager.API_HostAddress}}/api/task/1
+Content-Type: application/json
+
+{
+  "name": "Tarefa Atualizada",
+  "description": "Descrição atualizada",
+  "priority": 2,
+  "dueDate": "2024-12-25T23:59:59",
+  "status": 1
+}
+
+###
+
+DELETE {{TaskManager.API_HostAddress}}/api/task/1
+Accept: application/json
